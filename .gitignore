@@ -1,0 +1,41 @@
+# 凭证与私钥：绝不入库
+.env
+.env.*
+credentials.json
+auth.json
+token.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.npmrc
+.pypirc
+
+# 构建 / 缓存 / 依赖
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.log
+
+# 发布暂存与打包产物
+.stage/
+*.zip
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# WorkBuddy 本地项目数据（记忆、会话配置），不入库
+.workbuddy/
